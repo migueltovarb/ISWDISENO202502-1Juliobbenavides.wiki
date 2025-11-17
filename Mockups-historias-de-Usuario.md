@@ -1,1 +1,1 @@
-[HU001](https://github.com/migueltovarb/ISWDISENO202502-1Juliobbenavides/wiki/HU001)
+.
