@@ -1,16 +1,6 @@
 # Levantamiento de Requerimientos  
 _Plataforma de Inscripción a Cursos Universitarios_
 
-## 1. Actores del sistema
-
-| Actor         | Descripción                                                                 |
-|--------------|-----------------------------------------------------------------------------|
-| Estudiante   | Usuario que consulta la oferta académica y se inscribe en cursos.          |
-| Profesor     | Usuario que imparte uno o más grupos de cursos y consulta sus listas.      |
-| Administrador| Usuario que gestiona cursos, grupos, horarios, cupos y reportes.           |
-| Pasarela de pagos | Sistema externo que procesa pagos de cursos de extensión.             |
-| Servidor de correo | Servicio externo que envía correos de confirmación y notificación.   |
-
 ---
 
 ## 2. Requerimientos funcionales
