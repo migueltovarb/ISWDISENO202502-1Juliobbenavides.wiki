@@ -1,53 +1,7 @@
 # Levantamiento de Requerimientos  
 _Plataforma de Inscripción a Cursos Universitarios_
 
----
-
-## 1. Descripción general del sistema
-
-La plataforma permite a los **estudiantes**:
-
-- Consultar cursos ofrecidos por la universidad.
-- Ver horarios y cupos disponibles por grupo.
-- Inscribirse y cancelar inscripciones a cursos.
-- Realizar pagos en línea para cursos de extensión.
-- Recibir confirmaciones por correo electrónico.
-
-Y permite a los **administradores**:
-
-- Gestionar cursos (crear, modificar, activar/desactivar).
-- Asignar profesores y configurar horarios.
-- Gestionar cupos por grupo.
-- Consultar inscripciones y pagos realizados.
-
-El sistema se integra con:
-
-- Una **pasarela de pagos** para los cursos de extensión.
-- Un **servidor de correo** para notificaciones y confirmaciones.
-
----
-
-## 2. Alcance
-
-### 2.1 Incluye
-
-- Gestión de usuarios (estudiante, profesor, administrador) y autenticación.
-- Gestión de cursos, profesores, horarios y cupos.
-- Inscripción y cancelación de cursos.
-- Envío de correos de confirmación.
-- Integración con pasarela de pagos para cursos de extensión.
-- Reportes básicos de inscripciones (al menos un listado por curso/grupo).
-
-### 2.2 Fuera de alcance (primera versión)
-
-- Gestión completa de notas, calificaciones y actas.
-- Integración profunda con el sistema académico central (más allá de lo necesario para el proyecto).
-- Facturación electrónica legal ante entidades externas (DIAN, etc.) — se manejará solo un comprobante de pago interno.
-- Módulos avanzados de analítica o BI.
-
----
-
-## 3. Actores del sistema
+## 1. Actores del sistema
 
 | Actor         | Descripción                                                                 |
 |--------------|-----------------------------------------------------------------------------|
@@ -59,9 +13,9 @@ El sistema se integra con:
 
 ---
 
-## 4. Requerimientos funcionales
+## 2. Requerimientos funcionales
 
-### 4.1 Lista de requerimientos funcionales
+### 2.1 Lista de requerimientos funcionales
 
 | ID    | Nombre                      | Prioridad | Esencial |
 |-------|-----------------------------|-----------|----------|
@@ -90,7 +44,7 @@ El sistema se integra con:
 
 ---
 
-### 4.2 Especificación detallada de requerimientos funcionales esenciales
+### 2.2 Especificación detallada de requerimientos funcionales esenciales
 
 #### RF-02 – Autenticación de usuarios
 
@@ -261,9 +215,9 @@ El sistema se integra con:
 
 ---
 
-## 5. Requerimientos no funcionales
+## 3. Requerimientos no funcionales
 
-### 5.1 Lista de requerimientos no funcionales
+### 3.1 Lista de requerimientos no funcionales
 
 | ID     | Nombre                         | Categoría          | Prioridad | Esencial |
 |--------|--------------------------------|--------------------|-----------|----------|
@@ -285,7 +239,7 @@ El sistema se integra con:
 
 ---
 
-### 5.2 Especificación detallada de requerimientos no funcionales esenciales
+### 3.2 Especificación detallada de requerimientos no funcionales esenciales
 
 #### RNF-01 – Tiempo de respuesta
 
