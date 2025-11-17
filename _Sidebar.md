@@ -1,12 +1,14 @@
 - [[Home]]
-##  Documentación
+##  DOCUMENTACIÓN
 - [[Levantamiento De Requerimientos ]]
 - [[Historias De Usuario]]
 - [[Escenarios de Calidad]]
 - [[Mockups historias de Usuario]]
 
-##  Diagramas
+##  DIAGRAMAS
 - [[User Story Map]]
 - [[Diagrama de Contexto]]
 - [[Diagrama de Componentes]]
+- [[Diagrama de Clases]]
+- [[Vistas de ususario]]
 - [[Diagrama de Clases]]
