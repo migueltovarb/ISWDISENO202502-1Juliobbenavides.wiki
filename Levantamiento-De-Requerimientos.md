@@ -3,9 +3,9 @@ _Plataforma de Inscripción a Cursos Universitarios_
 
 ---
 
-## 2. Requerimientos funcionales
+## 1. Requerimientos funcionales
 
-### 2.1 Lista de requerimientos funcionales
+### 1.1 Lista de requerimientos funcionales
 
 | ID    | Nombre                      | Prioridad | Esencial |
 |-------|-----------------------------|-----------|----------|
@@ -34,7 +34,7 @@ _Plataforma de Inscripción a Cursos Universitarios_
 
 ---
 
-### 2.2 Especificación detallada de requerimientos funcionales esenciales
+### 1.2 Especificación detallada de requerimientos funcionales esenciales
 
 #### RF-02 – Autenticación de usuarios
 
@@ -205,9 +205,9 @@ _Plataforma de Inscripción a Cursos Universitarios_
 
 ---
 
-## 3. Requerimientos no funcionales
+## 2. Requerimientos no funcionales
 
-### 3.1 Lista de requerimientos no funcionales
+### 2.1 Lista de requerimientos no funcionales
 
 | ID     | Nombre                         | Categoría          | Prioridad | Esencial |
 |--------|--------------------------------|--------------------|-----------|----------|
@@ -229,7 +229,7 @@ _Plataforma de Inscripción a Cursos Universitarios_
 
 ---
 
-### 3.2 Especificación detallada de requerimientos no funcionales esenciales
+### 2.2 Especificación detallada de requerimientos no funcionales esenciales
 
 #### RNF-01 – Tiempo de respuesta
 
