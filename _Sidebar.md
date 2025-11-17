@@ -10,5 +10,5 @@
 - [[Diagrama de Contexto]]
 - [[Diagrama de Componentes]]
 - [[Diagrama de Clases]]
-- [[Vistas de ususario]]
-- [[Diagrama de Clases]]
+- [[Vistas de desarrollo]]
+- [[Vista despliegue]]
