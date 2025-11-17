@@ -11,4 +11,3 @@
 - [[Diagrama de Componentes]]
 - [[Diagrama de Clases]]
 - [[Vista de desarrollo]]
-- [[Vista despliegue]]
