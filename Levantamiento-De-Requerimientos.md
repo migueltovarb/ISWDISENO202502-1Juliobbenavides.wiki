@@ -63,9 +63,6 @@ El sistema se integra con:
 
 ### 4.1 Lista de requerimientos funcionales
 
-> Nota: Se marcan como **Esencial = Sí** los que son clave para el sistema.  
-> Los demás se pueden dejar como **segunda versión** si tu profe te pide recortar.
-
 | ID    | Nombre                      | Prioridad | Esencial |
 |-------|-----------------------------|-----------|----------|
 | RF-01 | Registro de estudiantes     | Media     | No       |
@@ -90,8 +87,6 @@ El sistema se integra con:
 | RF-20 | Integración de pagos        | Alta      | Sí       |
 | RF-21 | Confirmación de pagos       | Alta      | Sí       |
 | RF-22 | Facturación                 | Media     | No       |
-
-> En la especificación detallada, RF-12 a RF-15 se agrupan como **“Gestión de cursos”** para simplificar.
 
 ---
 
