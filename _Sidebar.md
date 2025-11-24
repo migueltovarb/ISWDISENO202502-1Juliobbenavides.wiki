@@ -11,3 +11,8 @@
 - [[Diagrama de Componentes]]
 - [[Diagrama de Clases]]
 - [[Vista de desarrollo]]
+- [[Vista de desplliegue]]
+
+##CASOS DE USO
+
+##ESPESIFICACIÓN
