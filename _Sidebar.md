@@ -11,7 +11,7 @@
 - [[Diagrama de Componentes]]
 - [[Diagrama de Clases]]
 - [[Vista de desarrollo]]
-- [[Vista de desplliegue]]
+- [[Vista de despliegue]]
 
 ##  CASOS DE USO
 - [[Casos de uso]]
