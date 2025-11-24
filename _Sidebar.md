@@ -16,4 +16,4 @@
 ##  CASOS DE USO
 - [[Casos de uso]]
 
-##  ESPESIFICACIÓN
+##  ESPECIFICACIÓN
