@@ -13,6 +13,6 @@
 - [[Vista de desarrollo]]
 - [[Vista de desplliegue]]
 
-##CASOS DE USO
+##  CASOS DE USO
 
-##ESPESIFICACIÓN
+##  ESPESIFICACIÓN
