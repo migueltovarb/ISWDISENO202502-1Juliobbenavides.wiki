@@ -91,7 +91,7 @@
 | Identificador | HU008 |
 |--------------|-------|
 | **Título** | _Correo de confirmación_ |
-| **Descripción** | Como **estudiante**, quiero recibir un correo de confirmación cuando me inscriba en un curso o se apruebe un pago, para tener un comprobante de la operación. |
+| **Descripción** | Como **estudiante**, quiero recibir una notificación confirmación cuando me inscriba en un curso o se apruebe un pago, para tener un comprobante de la operación. |
 | **Criterios de aceptación** | - Tras inscripción exitosa, se envía correo con curso, grupo y estado.<br>- Para extensión, se envía correo adicional con resultado del pago (referencia y monto).<br>- Si el envío falla, se registra en el repositorio de notificaciones con estado **FALLIDO**. |
 | **Mockup** | [[HU008]] |
 | **Autor** | Julio Bolaños |
