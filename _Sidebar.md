@@ -6,7 +6,7 @@
 - [[Mockups historias de Usuario]]
 
 ##  DIAGRAMAS
-- [[User Story Map]]
+-[User Story Map]
 - [[Diagrama de Contexto]]
 - [[Diagrama de Componentes]]
 - [[Diagrama de Clases]]
