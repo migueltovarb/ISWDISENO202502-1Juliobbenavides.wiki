@@ -1,8 +1,8 @@
-# Plataforma de Inscripciones Universitarias
+# Sistema de Inscripción a Cursos Universitarios
 Wiki del Proyecto  
 Versión: 1.0  
 Estado: Borrador  
-Fecha: 25 de noviembre de 2025
+Fecha: 23 de noviembre de 2025
 
 ## 1. Visión General del Proyecto
 La Plataforma de Inscripciones Universitarias digitaliza y optimiza la oferta académica y el proceso de inscripción de estudiantes. Permite explorar cursos (regulares y de extensión), consultar grupos con horarios y cupos, inscribirse, pagar cursos de extensión, recibir notificaciones y administrar la oferta desde un panel para administradores.
