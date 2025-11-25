@@ -19,4 +19,3 @@
 ##  ESPECIFICACIÓN
 - [[Especificacion]]
 
-## VIDEO
