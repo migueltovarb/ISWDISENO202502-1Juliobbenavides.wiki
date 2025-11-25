@@ -7,7 +7,7 @@
 | Identificador | HU001 |
 |--------------|-------|
 | **Título** | _Autenticación y roles_ |
-| **Descripción** | Como **estudiante o administrador**, quiero iniciar sesión con mis credenciales para acceder al sistema de forma segura. |
+| **Descripción** | Como **estudiante o administrador**, quiero registrarme e iniciar sesión con mis credenciales para acceder al sistema de forma segura. |
 | **Criterios de aceptación** | - El sistema permite login con correo, identificación y contraseña.<br>- Solo usuarios registrados pueden acceder.<br>- La sesión persiste entre recargas mediante cookie `SESSION` (JWT).<br>- Muestra mensaje de error si las credenciales son incorrectas.<br>- No es posible acceder a pantallas internas sin estar autenticado. |
 | **Mockup** | [[HU001]] |
 | **Autor** | Julio Bolaños |
