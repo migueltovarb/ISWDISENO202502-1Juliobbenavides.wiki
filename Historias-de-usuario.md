@@ -129,3 +129,5 @@
 | **Título** | _Configurar horarios y cupos y consultar inscritos_ |
 | **Descripción** | Como **administrador**, quiero configurar los horarios y cupos de los grupos y ver métricas de inscritos para controlar la oferta y ocupación de los cursos. |
 | **Criterios de aceptación** | - Defino horarios para cada grupo (día, hora inicio, hora fin, salón).<br>- Establezco el **cupo máximo** por grupo.<br>- El sistema muestra **inscritosActuales/cupoMaximo** en la tarjeta del curso.<br>- En reportes se consulta **Total Inscripciones** global. |
+| **Mockup** | [[HU010]] |
+| **Autor** | Julio Bolaños |
