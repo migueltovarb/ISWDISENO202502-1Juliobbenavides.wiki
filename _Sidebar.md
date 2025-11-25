@@ -20,5 +20,5 @@
 - [[Especificacion]]
 
 ## VIDEO
-- [[Especificacion]]
+- [[Link]]
 
