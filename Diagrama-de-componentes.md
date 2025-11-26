@@ -1,2 +1,3 @@
 
-![diagram (1)](https://github.com/user-attachments/assets/f73b5200-f93d-45cd-9906-fb8f61dfc697)
+<img width="1077" height="673" alt="image" src="https://github.com/user-attachments/assets/a3d1dd54-e7fc-4ce5-8720-75bf5727b079" />
+
