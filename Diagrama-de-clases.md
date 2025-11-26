@@ -1,3 +1,2 @@
 
-
-<img width="1016" height="1172" alt="clases" src="https://github.com/user-attachments/assets/fae28704-2355-49ac-bf0a-a7052ea691e0" />
+<img width="1016" height="1137" alt="clasess" src="https://github.com/user-attachments/assets/6e0aab54-1eb6-47a1-b36e-9ce7f6808340" />
